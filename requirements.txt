@@ -1,0 +1,5 @@
+open the terminal and type
+
+pip instal selenium
+pip install pyautogui
+
